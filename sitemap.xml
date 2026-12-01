@@ -12,4 +12,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://super9tn.com/locations.html</loc>
+  </url>
+  <url>
+    <loc>https://super9tn.com/location-turney.html</loc>
+  </url>
+  <url>
+    <loc>https://super9tn.com/location-sanders.html</loc>
+  </url>
+  <url>
+    <loc>https://super9tn.com/location-davenport.html</loc>
+  </url>
 </urlset>

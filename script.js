@@ -11,6 +11,31 @@
     });
   }
 
+  var locationsDropdown = document.querySelector('.locations-dropdown');
+  if (locationsDropdown) {
+    var locationsSummary = locationsDropdown.querySelector('summary');
+
+    locationsDropdown.addEventListener('pointerenter', function (event) {
+      if (event.pointerType === 'mouse') {
+        locationsDropdown.open = true;
+      }
+    });
+
+    locationsDropdown.addEventListener('pointerleave', function (event) {
+      if (event.pointerType === 'mouse' && !locationsDropdown.contains(document.activeElement)) {
+        locationsDropdown.open = false;
+      }
+    });
+
+    locationsDropdown.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && locationsDropdown.open) {
+        event.preventDefault();
+        locationsDropdown.open = false;
+        locationsSummary.focus();
+      }
+    });
+  }
+
   // Inside Super 9 carousel: 2-second auto-advance
   var carousel = document.querySelector('.inside-carousel');
   if (carousel) {
